@@ -17,3 +17,5 @@ WebElementsAutomation/
 ├── pom.xml                                                 # Maven dependencies (Selenium Java)
 ├── index.html                                              # Practice webpage with all web elements
 └── src/main/java/org/example/AllWebElementsAutomation.java # Modular Selenium automation suite
+
+
