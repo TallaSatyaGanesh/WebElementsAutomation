@@ -13,7 +13,6 @@ An end-to-end QA automation framework built with **Java**, **Selenium WebDriver*
 ## Project Structure
 ```text
 
-
 WebElementsAutomation/
 ├── pom.xml                                                 # Maven dependencies (Selenium Java)
 ├── index.html                                              # Practice webpage with all web elements
